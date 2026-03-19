@@ -47,8 +47,8 @@ pointer-events:none;
 }
 
 .images-container img{
-        width:160px;
-        height:120px;
+    width:220px;
+    height:150px;
         object-fit:cover;
         border-radius:12px;
         transition: transform .28s ease, box-shadow .28s ease, filter .28s ease;
@@ -69,5 +69,16 @@ pointer-events:none;
     }
     100%{
         box-shadow: 0 0 8px rgba(255,75,92,0.35), 0 0 18px rgba(255,201,76,0.12);
+    }
+}
+
+/* Responsive: smaller screens get fluid images */
+@media (max-width: 600px){
+    .images-container img{
+        width:44vw;
+        height:auto;
+    }
+    .images-container{
+        gap:12px;
     }
 }
