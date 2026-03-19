@@ -1,0 +1,73 @@
+body{
+    background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+    font-family: Arial;
+    text-align:center;
+    color:white;
+    margin-top:100px;
+}
+
+h1{
+    font-size:50px;
+}
+
+button{
+    padding:15px 30px;
+    font-size:20px;
+    border:none;
+    border-radius:10px;
+    background:white;
+    color:#ff4b5c;
+    cursor:pointer;
+}
+
+#message{
+    font-size:28px;
+    margin-top:40px;
+}
+
+canvas{
+position:fixed;
+top:0;
+left:0;
+pointer-events:none;
+}
+
+/* Images row and glowing effect */
+.images-container{
+    margin-top:24px;
+    display:none; /* hidden until the surprise starts */
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+    align-items:center;
+}
+
+.images-container.visible{
+    display:flex;
+}
+
+.images-container img{
+        width:160px;
+        height:120px;
+        object-fit:cover;
+        border-radius:12px;
+        transition: transform .28s ease, box-shadow .28s ease, filter .28s ease;
+        animation: glow 2.8s infinite ease-in-out;
+}
+
+.images-container img:hover{
+        transform: translateY(-6px) scale(1.04);
+        filter: brightness(1.06);
+}
+
+@keyframes glow{
+    0%{
+        box-shadow: 0 0 8px rgba(255,75,92,0.35), 0 0 18px rgba(255,201,76,0.12);
+    }
+    50%{
+        box-shadow: 0 0 20px rgba(255,201,76,0.8), 0 0 36px rgba(255,75,92,0.28);
+    }
+    100%{
+        box-shadow: 0 0 8px rgba(255,75,92,0.35), 0 0 18px rgba(255,201,76,0.12);
+    }
+}
